@@ -6,9 +6,7 @@ import './About.css';
 function About() {
     return (
         <Row className='about-page'>
-            <Row className='about-nav-row'>
-                <BoilerPlate />
-            </Row>
+            
 
             <Row style={{ marginTop: '60px' }}><h1 id="AboutTitle" style={{
                 height: '100%',

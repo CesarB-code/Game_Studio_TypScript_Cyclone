@@ -47,9 +47,7 @@ function VideoHome() {
         backgroundSize: 'cover',
       }}
     >
-      <Row>
-        <BoilerPlate fixed={false} />
-      </Row>
+      
       <Row>
       <Col className="col-2 sidebar-column">
       <SideBar></SideBar>

@@ -70,8 +70,8 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
                             onMouseEnter={() => setIsDropped(true)}
                             onMouseLeave={() => setIsDropped(false)}
                         >
-                            <NavDropdown.Item href="/about" className="ps-2">About</NavDropdown.Item>
-                            <NavDropdown.Item href="/teamMembers" className="ps-2">Team Members</NavDropdown.Item>
+                            <NavDropdown.Item  href="/about" className="ps-2">About</NavDropdown.Item>
+                            <NavDropdown.Item  href="/teamMembers" className="ps-2">Team Members</NavDropdown.Item>
                         </NavDropdown>
                     </Nav>
                     <Card className="mx-2 mt-3 overflow-hidden">

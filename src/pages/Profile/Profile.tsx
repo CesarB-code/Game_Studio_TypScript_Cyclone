@@ -89,7 +89,6 @@ function Profile() {
 const pathData:string = ' M 0 150 L 250 150 L 50 150 Z ';
     return (
         <Container className="Profile-container" fluid style={{ overflowX: 'hidden', overflowY: 'scroll' }}>
-            <BoilerPlate />
             <Row><Col><svg viewBox=' 0 0 300 150' >
                 <path d={pathData} fill="blue" stroke= "blue" strokeWidth={10}></path>
                 </svg></Col><Col><div ref={pixiContainer} /></Col>

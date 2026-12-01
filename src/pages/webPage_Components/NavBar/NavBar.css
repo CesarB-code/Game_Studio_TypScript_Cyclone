@@ -14,6 +14,15 @@
     font-family: fantasy;
 }
 
+.navbar .dropdown-menu {
+    background-color: #343a40;
+}
+
+.navbar .dropdown-menu .dropdown-item,
+.navbar .dropdown-menu .dropdown-item:hover {
+    color: white;
+}
+
 .webHeader {
     color: white;
     text-shadow: 1px 1px 10px white;

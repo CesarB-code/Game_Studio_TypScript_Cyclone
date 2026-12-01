@@ -14,10 +14,7 @@ function Store() {
     return (
         <Container fluid className='main-background'>
 
-            <Row className='store-nav-row'>
-                <BoilerPlate />
-            </Row>
-
+           
             <Row style={{ marginTop: '60px' }}><h1 id="StoreTitle" style={{
                 height: '100%',
                 color: 'white',

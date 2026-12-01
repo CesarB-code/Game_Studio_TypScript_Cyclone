@@ -3,13 +3,16 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import AppRoutes from './Routes/Route';
 import { height } from './DrawingFunctions/InteractionMethods';
-
+import { Row } from 'react-bootstrap';
+import BoilerPlate from './pages/webPage_Components/NavBar/NavBar';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
 
-
+<Row>
+        <BoilerPlate fixed={false} />
+      </Row>
     <AppRoutes />
 
   </React.StrictMode>

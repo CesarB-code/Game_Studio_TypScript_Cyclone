@@ -19,9 +19,7 @@ function TeamMembers() {
     
     return (
         <Container fluid className="team-members-page">
-            <Row>
-                <BoilderPlate />
-            </Row>
+            
             <Row>
                 <h1 className="team-members-title">Team Memebers</h1>
             </Row>

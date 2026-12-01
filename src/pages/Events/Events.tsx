@@ -12,10 +12,7 @@ function Events() {
     return (
         <Container fluid style={{ backgroundPosition: 'center', height: '100vh', overflowX: 'hidden', overflowY: 'scroll', backgroundImage: `url(${overlayImage})` }} >
             <Row >
-                <Row>
-                    <BoilderPlate />
-
-                </Row>
+               
                 <Row style={{ marginTop: '100px' }} ><h1 id="NewsTitle" style={{
                     height: '100%',
                     color: 'white',
