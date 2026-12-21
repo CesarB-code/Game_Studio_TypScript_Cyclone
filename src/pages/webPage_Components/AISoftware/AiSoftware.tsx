@@ -10,6 +10,7 @@ import {
 import * as Interaction from '../../../DrawingFunctions/InteractionMethods';
 
 import './AISoftware.css';
+import { CgOverflow } from 'react-icons/cg';
 
 type FaceParams = [number, number, number, number, number];
 type EarParams = ["left" | "right", number, number, number, number, number, number];
@@ -188,12 +189,12 @@ function AISoftware() {
 
     }, []);
     return (
-        <Card id='cardRow' className='w-100 rounded-5 d-flex flex-column p-3 p-md-4 ai-software-card'>
-            <Row className='mb-3 text-center'>
+        <Card id='cardRow' className='card-background w-100 rounded-5  flex p-3 p-md-4 ai-software-card' >
+            <Row className='mb-3 text-center w-100 mx-0 px-2'style={{opacity:"1"}} >
                 <h1 id='AITitle'>AI Software</h1>
             </Row>
 
-            <Row className='g-4 align-items-center flex-grow-1' id='ContentRow'>
+            <Row className='g-4 align-items-center flex-grow-1' id='ContentRow' style={{opacity:"1"}}>
                 <Col xs={12} md={6} className='d-flex justify-content-center'>
                     <canvas
                         ref={canvasRef}
@@ -204,21 +205,38 @@ function AISoftware() {
                 </Col>
 
                 <Col xs={12} md={6} className='d-flex align-items-center'>
+                     <div style={{ color: 'white', textAlign: 'center', padding: '20px' }}>
+                      <h3
+                        style={{
+                          fontFamily: 'fantasy',
+                          fontSize: '28px',
+                          textShadow: '2px 2px 4px black',
+                        }}
+                      >
+                        Advanced AI Technology
+                      </h3>
+                      <p style={{ textShadow: '2px 2px 4px black' }}>
+                        Explore our cutting-edge artificial intelligence systems that power adaptive gameplay. Our AI learns from your playstyle, creates unique challenges, and delivers personalized gaming experiences that keep every session fresh and engaging.
+                      </p>
+                    </div>
                     <p style={{ color: 'white', borderColor: 'black', fontFamily: 'Trebuchet MS, sans-serif', textAlign: 'center', overflowY: 'auto', height: '100%', margin: '0px', textShadow: '2px 2px 4px black' }}>
                         For a complete demo of our new AI Drawing Software or for a preorder of our software, click on the buttons below.
                     </p>
                 </Col>
             </Row>
 
-            <Row className='mt-4 justify-content-center w-100'>
+            <Row >
                 
-                <button type="button" className="btn btn-primary rounded-3 h-100">
+                <button type="button" className="btn btn-primary rounded-3  h-100">
                     Demo
                 </button>
-                <button type="button" className="btn btn-primary rounded-3 h-100">
+               
+
+            </Row>
+            <Row>
+                 <button type="button" className="btn btn-primary rounded-3 h-100">
                     Preorder
                 </button>
-
             </Row>
         </Card>
     );

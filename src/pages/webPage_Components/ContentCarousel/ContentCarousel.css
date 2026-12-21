@@ -33,13 +33,16 @@
     margin: 0px;
     object-fit: fill;
 }
-
+#cardRow.mainElement{
+    padding:0px
+}
 #cardRow {
     border-color: white;
     border-width: 5px;
     border-style: solid;
     padding: 0px;
     margin: 0px;
+    height: 100%;
 }
 
 #cardRow:hover {

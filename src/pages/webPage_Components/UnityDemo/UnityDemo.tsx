@@ -9,7 +9,7 @@ type UnityDemoProps = {
 
 function UnityDemo({ useRef, useState }: UnityDemoProps) {
     return (
-        <Card id="cardR" className="rounded-5 middleCard unity-demo-card">
+        <Card id="cardR" className="rounded-5 middleCard unity-demo-card"style={{ backgroundColor:'rgb(0,0,0,0.5)'}}>
             <Row className="mb-3 text-center">
                 <h2 className="title">Description</h2>
             </Row>

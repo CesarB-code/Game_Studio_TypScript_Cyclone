@@ -27,7 +27,6 @@ function BottomWebLinks() {
 
     return (
         <Row className='bottomWebPage g-0'>
-            <Col xs={12} md={3} lg={2} id='label' className='footer-hero' />
 
             <Col xs={12} md={9} lg={10} id='info'>
                 <div className='footer-content'>

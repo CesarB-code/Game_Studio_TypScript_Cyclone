@@ -44,7 +44,7 @@
 
 .unity-demo-copy::-webkit-scrollbar-thumb {
     overflow-y: scroll;
-    overflow-d: scroll;
+    overflow-x: scroll;
     background-color: #F2a3a8;
     border-radius: 999px;
     min-height: 28px;

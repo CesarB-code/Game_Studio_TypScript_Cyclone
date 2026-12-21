@@ -11,7 +11,8 @@ import MyImage3 from '../../../assets/sufyan-5NrbL6F68V0-unsplash.jpg'
 
 import './ContentCarousel.css';
 function ContentCarousel() {
-    return (<Card id='cardRow' className=" mainElement  ">
+    return (
+    <Card id='cardRow' className=" mainElement  ">
         <Carousel interval={1000} className="carousel" >
             <CarouselItem>
                 <img

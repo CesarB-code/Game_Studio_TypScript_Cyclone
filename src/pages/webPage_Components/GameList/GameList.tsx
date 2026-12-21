@@ -27,21 +27,22 @@ type GameCardProps = {
 };
 
 const GameCard = ({ image, title, description, isFlipped, isScrolling, onFlip, onScroll, firstText, secondText }: GameCardProps) => (
-    <Col xs={6} md={4} className='d-flex game-card-col'>
+    <Col className='h-100 d-flex game-card-col'>
+         
         <Container className='game-card-container h-100'>
 
             {isFlipped ? (
 
 
                 <Card className={` h-100 Card ${isFlipped ? "switch" : ""}`} >
-                    <CardImgOverlay className="d-flex  p-3">
+                    <CardImgOverlay >
 
                         <RiArrowGoBackLine onClick={onFlip} className="card-symbol" style={{ position: 'absolute', left: '8px', cursor: 'pointer', zIndex: 10, fontSize: '32px' }} />
 
 
 
                     </CardImgOverlay>
-                    <CardImg id='startSwitch' variant="top" src={Back} style={{
+                    <CardImg id='startSwitch' className="card-img-overlay" variant="top" src={Back} style={{
                         width: "100%",
                         height: "100%",
                         objectFit: "cover",
@@ -136,12 +137,36 @@ function GameList({ button1, button2 }: GameListProps) {
     };
 
     return (
-        <Card id="cardRow" className="rounded-5 flex-column">
-            <Row><h1 id="GameTitle">Game List</h1></Row>
+        <Card id="cardRow" className="card-back rounded-5 flex-column">
+            <Row><Col className="col-4"><h1 id="GameTitle">Game List</h1></Col> <Col>
+                <div style={{ color: 'white', textAlign: 'center', padding: '20px' }}>
+              <h2
+                style={{
+                  fontFamily: 'fantasy',
+                  fontSize: '28px',
+                  marginBottom: '15px',
+                  textShadow: '2px 2px 4px black',
+                }}
+              >
+                Explore Our Games
+              </h2>
+              
+            </div>
+            </Col></Row>
+           
             <Row className="flex-nowrap" id="gameList">
 
-
-                {gamesData.map((game, index) => (
+<Col className="col-4"style={{ color: 'white', textAlign: 'center', padding: '20px' }}><p
+                style={{
+                  fontSize: '16px',
+                  lineHeight: '1.6',
+                  textShadow: '2px 2px 4px black',
+                }}
+              >
+                Discover our latest titles and experience the future of gaming. Each game in our collection features unique gameplay mechanics, stunning visuals, and our signature adaptive AI system that learns from your playstyle. Browse our full game list below to find your next favorite game.
+              </p></Col>
+              <Col className="game-card-scroll">
+              <Row className="flex-nowrap game-card-track">{gamesData.map((game, index) => (
 
 
                     <GameCard
@@ -158,7 +183,8 @@ function GameList({ button1, button2 }: GameListProps) {
                     />
 
 
-                ))}
+                ))}</Row></Col>
+               
             </Row>
         </Card>
     );

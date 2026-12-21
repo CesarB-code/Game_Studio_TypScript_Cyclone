@@ -10,9 +10,7 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
 
-<Row>
-        <BoilerPlate fixed={false} />
-      </Row>
+
     <AppRoutes />
 
   </React.StrictMode>

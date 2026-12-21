@@ -1,5 +1,7 @@
 .sidebar-nav .nav-link {
 	color: white;
+	padding: 10px ;
+	padding-left: 20px;
 }
 .sidebar-nav .nav-link:hover {
 	color: #F1535d;

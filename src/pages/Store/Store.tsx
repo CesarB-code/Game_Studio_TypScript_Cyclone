@@ -13,7 +13,9 @@ import './Store.css';
 function Store() {
     return (
         <Container fluid className='main-background'>
-
+<Row>
+        <BoilerPlate />
+      </Row>
            
             <Row style={{ marginTop: '60px' }}><h1 id="StoreTitle" style={{
                 height: '100%',

@@ -4,13 +4,16 @@ import {
     Container
 } from 'react-bootstrap';
 import NewsCarousel from '../webPage_Components/NewsCarousel/NewsCarousel';
-import BoilderPlate from '../webPage_Components/NavBar/NavBar';
+import BoilerPlate from '../webPage_Components/NavBar/NavBar';
 import overlayImage from '../../assets/takashi-miyazaki-64ajtpEzlYc-unsplash.jpg';
 import EventCards from '../webPage_Components/EventCards/EventCards';
 import './Events.css';
 function Events() {
     return (
         <Container fluid style={{ backgroundPosition: 'center', height: '100vh', overflowX: 'hidden', overflowY: 'scroll', backgroundImage: `url(${overlayImage})` }} >
+           <Row>
+        <BoilerPlate />
+      </Row>
             <Row >
                
                 <Row style={{ marginTop: '100px' }} ><h1 id="NewsTitle" style={{

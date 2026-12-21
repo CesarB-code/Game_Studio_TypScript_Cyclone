@@ -5,8 +5,10 @@ import './About.css';
 
 function About() {
     return (
-        <Row className='about-page'>
-            
+        <Row className='about-page about-background g-0'>
+            <Row>
+        <BoilerPlate />
+      </Row>
 
             <Row style={{ marginTop: '60px' }}><h1 id="AboutTitle" style={{
                 height: '100%',

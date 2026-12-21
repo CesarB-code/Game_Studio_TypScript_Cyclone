@@ -19,7 +19,7 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
     return (
 
 
-<Navbar id='custom-navbar' expand="xl" className="bg-grey " fixed={fixed ? 'top' : undefined} data-bs-theme="dark" style={{ padding: '0px', margin: 0 }} >
+<Navbar id='custom-navbar' expand="xl" className=" " fixed={fixed ? 'top' : undefined}  style={{ padding: '0px', margin: 0 }} >
 
             <Navbar.Brand href="/home" className="webHeader" style={{ fontFamily: 'fantasy' }}  >
                 <Row >
@@ -40,10 +40,11 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
             <div className="ms-auto d-flex align-items-center">
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
             </div>
-            <NavbarOffcanvas id="basic-navbar-nav">
+            <NavbarOffcanvas id="basic-navbar-nav" placement="start" responsive="xl">
                 <Offcanvas.Header
                     closeButton
                     closeVariant="white"
+                    className="navbar-responsive-header"
                     style={{
                         minHeight: '100px',
                         backgroundImage: `url("${offcanvasHeaderImage}")`,
@@ -55,8 +56,8 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
                         Cyclone
                     </Offcanvas.Title>
                 </Offcanvas.Header>
-                <Offcanvas.Body className="ps-0" style={{ backgroundColor: '#343a40', color: 'white' }}>
-                    <Nav className="flex-column align-items-start gap-2" style={{ width: '100%' }}>
+                <Offcanvas.Body className="navbar-responsive-body ps-0" style={{ backgroundColor: '#343a40', color: 'white' }}>
+                    <Nav className="navbar-responsive-links flex-column align-items-start gap-2" style={{ width: '100%' }}>
                         <Nav.Link href="/home" className="ps-2">Home</Nav.Link>
                         <Nav.Link href="/profile" className="ps-2">Profile</Nav.Link>
                         <Nav.Link href="/store" className="ps-2">Store</Nav.Link>
@@ -70,20 +71,19 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
                             onMouseEnter={() => setIsDropped(true)}
                             onMouseLeave={() => setIsDropped(false)}
                         >
-                            <NavDropdown.Item  href="/about" className="ps-2">About</NavDropdown.Item>
-                            <NavDropdown.Item  href="/teamMembers" className="ps-2">Team Members</NavDropdown.Item>
+                            <NavDropdown.Item href="/about" className="ps-2">About</NavDropdown.Item>
+                            <NavDropdown.Item href="/teamMembers" className="ps-2">Team Members</NavDropdown.Item>
                         </NavDropdown>
                     </Nav>
-                    <Card className="mx-2 mt-3 overflow-hidden">
+                    <Card className="nav-sidebar-art mx-2 mt-3 overflow-hidden">
                         <Card.Img
-            src={offcanvasGif}
-            alt="Cyclone artwork"
+                            src={offcanvasGif}
+                            alt="Cyclone artwork"
                             className="img-fluid"
                             style={{ width: '100%', maxHeight: '240px', objectFit: 'cover', objectPosition: 'center' }}
                         />
                     </Card>
                 </Offcanvas.Body>
-                
             </NavbarOffcanvas>
 
 
@@ -104,4 +104,4 @@ function BoilerPlate({ fixed = true }: { fixed?: boolean }) {
 
     );
 }
-export default BoilerPlate; 
+export default BoilerPlate;
