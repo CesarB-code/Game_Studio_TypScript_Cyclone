@@ -12,6 +12,7 @@ import overlayImage from '../../assets/komiko-33631327.png';
 import '../../index.css';
 import BottomWebLinks from '../webPage_Components/BottomWebLinks/BottonWebLinks';
 import ContentCarousel from '../webPage_Components/ContentCarousel/ContentCarousel';
+import { motion } from "motion/react"
 
 function VideoHome() {
   const canvasRef1 = useRef(null);
